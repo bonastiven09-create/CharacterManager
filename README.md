@@ -29,4 +29,4 @@ CharacterrManager/
 
 - **Nama:** Bona Stiven Hutagalung
 - **NIM:** 253303621216
-- **Google Docs Bagian D:** [JavaVisual_TP03](253303621216)
+- **Google Docs Bagian D:** [JavaVisual_TP03](https://1drv.ms/w/c/1d78f010e614b050/IQA08zFVx5t5RaArTtTjArGcAdJMjgQH2ULtNtFXu0RGI5U?e=ZHRRjQ)
