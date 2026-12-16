@@ -6,7 +6,7 @@ Project Java sederhana untuk mengelola karakter menggunakan class dan enum dalam
 
 Screenshot berikut menunjukkan output program di terminal, termasuk hasil pemeriksaan `isAlive()`:
 
-![Screenshot output terminal Character Manager](screenshots/terminal-output.png)
+![Screenshot output terminal Character Manager](screenshots/terminal-outputTP3.png)
 
 ## Struktur Project
 
@@ -29,4 +29,4 @@ CharacterrManager/
 
 - **Nama:** Bona Stiven Hutagalung
 - **NIM:** 253303621216
-- **Google Docs Bagian D:** [JavaVisual_TP03](253303621216)
+- **Google Docs Bagian D:** https://1drv.ms/w/c/1d78f010e614b050/IQBYTKmJetBFRK0xc6kyhGRBAT2Zuwmc2ocx07QIgF1dN5c?e=79BVXX
