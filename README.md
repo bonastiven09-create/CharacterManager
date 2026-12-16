@@ -11,7 +11,8 @@ Project Java untuk mengelola dan menampilkan karakter melalui antarmuka grafis. 
 
 - **Brisa — HEALER, level 6:** dipilih sebagai karakter pendukung dengan level lebih tinggi agar variasi tipe dan statistik di daftar lebih terlihat.
 - **Raka — WARRIOR, level 2:** dipilih sebagai petarung pemula; levelnya yang rendah memberi kontras dengan karakter level tinggi seperti Brisa.
-
+![Screenshot output terminal Character Manager](screenshots/terminal-outputTP8.png)
+ 
 ## Struktur Project
 
 ```text
