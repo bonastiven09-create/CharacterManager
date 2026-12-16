@@ -13,7 +13,7 @@ Screenshot berikut menunjukkan output program di terminal, termasuk hasil pemeri
 ```text
 CharacterrManager/
 ├── screenshots/
-│   └── terminal-output.png
+│   └── terminal-output1.png
 ├── src/
 │   ├── Main.java
 │   └── com/
