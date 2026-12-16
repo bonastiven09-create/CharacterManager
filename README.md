@@ -1,92 +1,56 @@
-# Character Manager — TP5
+# Character Manager — TP12 (Java Visual SIH-6406)
 
-> **Mata kuliah:** Java Visual SIH-6406  
-> **Bahasa:** Java
+TP12 menyempurnakan antarmuka Swing dengan wireframe yang terstruktur dan bar status. Perubahan ini berfokus pada susunan komponen menggunakan layout manager agar tampilan tetap rapi saat ukuran jendela berubah.
 
-Aplikasi sederhana untuk mengelola karakter permainan. Project ini menggunakan class, enum, dan package untuk menerapkan encapsulation, operasi CRUD, serta analisis koleksi karakter.
+## Wireframe MainWindow v0.5
 
-## Daftar Isi
-
-- [Gambaran Umum](#gambaran-umum)
-- [Fitur TP5](#fitur-tp5)
-- [Analisis Pengujian TP5](#analisis-pengujian-tp5)
-- [Menjalankan Program](#menjalankan-program)
-- [Struktur Project](#struktur-project)
-- [Identitas](#identitas)
-- ![Screenshot output terminal Character Manager](screenshots/terminal-outputTP5.png)
-
-## Gambaran Umum
-
-Karakter memiliki nama, tipe, level, HP, attack, dan mana. Tipe karakter didefinisikan menggunakan enum `CharacterType`, sedangkan `CharacterManager` bertanggung jawab mengelola kumpulan karakter.
-
-## Fitur TP5
-
-### A. Kesetaraan Karakter dan Pencegahan Duplikat
-
-- `Character.equals()` membandingkan karakter berdasarkan nama secara case-sensitive.
-- `hashCode()` menggunakan atribut nama agar konsisten dengan `equals()`.
-- `CharacterManager.addCharacter()` menolak karakter dengan nama yang sudah terdaftar.
-
-### B. Operasi CRUD dan Statistik
-
-- Menambahkan karakter, mencari berdasarkan nama, dan menghapus berdasarkan nama.
-- Menghitung jumlah karakter melalui `getTotalCharacters()`.
-- Menghitung rata-rata level melalui `getAverageLevel()`.
-- Manager kosong menghasilkan rata-rata `0`, sehingga tidak terjadi pembagian dengan nol.
-
-### C. Pencarian dan Perhitungan Berdasarkan Tipe
-
-- `findByType(CharacterType type)` mengembalikan list baru berisi karakter dengan tipe yang cocok.
-- `countByType(CharacterType type)` hanya mengembalikan jumlah (`int`), bukan list internal. Dengan begitu, pemanggil dapat memperoleh ringkasan tanpa akses langsung ke koleksi manager.
-
-### D. Salinan List dan Object Reference
-
-- `getAllCharacters()` membuat defensive copy dari list internal. Menambahkan atau menghapus elemen pada list salinan tidak mengubah jumlah karakter di manager.
-- Salinan tersebut bersifat **shallow copy**: elemen karakter di dalamnya masih merujuk ke object yang sama. Karena itu, perubahan field sebuah karakter melalui reference lain tetap terlihat pada object yang dikelola manager.
-- Pengujian di `Main` membandingkan dua reference ke karakter Arjuna. Hasil `asli == duplikatReferensi` bernilai `true`; perubahan level melalui salah satunya terlihat melalui reference lainnya.
-
-## Analisis Pengujian TP5
-
-| Pengujian | Hasil yang ditunjukkan |
-| --- | --- |
-| Menambahkan nama yang sudah terdaftar | Penambahan ditolak dan total karakter tetap 3. |
-| Mencari karakter yang ada dan tidak ada | Merlin ditemukan; pencarian Zeus menghasilkan `null`. |
-| Menghitung rata-rata level | Rata-rata tiga karakter adalah `4.0`; manager kosong menghasilkan `0.0`. |
-| Mencari dan menghitung tipe `WARRIOR` | Arjuna ditemukan dan `countByType()` menghasilkan `1`. |
-| Menghapus Athena | Penghapusan berhasil; total karakter menjadi 2. |
-| Mengubah list hasil `getAllCharacters()` | Ukuran list salinan menjadi 3, sementara total manager tetap 2. |
-| Membandingkan object reference | Kedua reference menunjuk object yang sama; perubahan level terlihat dari keduanya. |
-
-## Menjalankan Program
-
-Pastikan JDK sudah terpasang, lalu jalankan perintah berikut di PowerShell dari direktori utama project:
-
-```powershell
-New-Item -ItemType Directory -Force out | Out-Null
-javac -d out src/Main.java src/com/unpri/charactermanager/model/Character.java src/com/unpri/charactermanager/model/CharacterManager.java src/com/unpri/charactermanager/model/CharacterType.java
-java -cp out Main
+```text
++------------------------------------------------------------------+
+| JPanel header — BorderLayout.NORTH                               |
+|   JLabel judul                                                   |
++-----------------------------------------------+------------------+
+| JScrollPane — BorderLayout.CENTER             | JPanel legenda   |
+|   JPanel kartu karakter                       | BorderLayout.EAST|
+|   GridLayout(0, 1)                             | BoxLayout Y_AXIS|
+|                                               |                  |
++-----------------------------------------------+------------------+
+| JPanel status — BorderLayout.SOUTH                               |
+|   BorderLayout: status kiri, versi kanan                         |
++------------------------------------------------------------------+
 ```
 
-Program mencetak hasil uji TP5 langsung ke terminal.
+## Praktik Layout dan Bar Status
+
+- Panel utama menggunakan `BorderLayout`: header ditempatkan di utara, daftar kartu yang dapat digulir di tengah, legenda role di timur, dan bar status di selatan.
+- Daftar karakter berada di dalam `JScrollPane`; kartu disusun satu kolom menggunakan `GridLayout(0, 1)`.
+- Legenda role menggunakan `BoxLayout` pada sumbu Y, sehingga chip role tersusun vertikal.
+- Bar status menggunakan `BorderLayout`: pesan status berada di kiri dan versi aplikasi di kanan. Saat jendela diperlebar, kedua label tetap di ujung masing-masing dan ruang tambahan mengisi bagian tengah.
+- Konstanta `APP_VERSION` yang sama dipakai untuk judul jendela dan label versi agar nilainya konsisten. Bar status menggunakan `FONT_MONO` dan `TEXT_MUTED` dari `AppTheme`.
+
+## Tampilan Program
+
+Screenshot menunjukkan jendela Character Manager v0.5 dengan daftar karakter yang dapat digulir, legenda role, pesan status di kiri, dan versi di kanan.
+![Screenshot output terminal Character Manager](screenshots/terminal-outputTP5.png)
+![Character Manager v0.5 dengan bar status](screenshots/terminal-output12.png)
 
 ## Struktur Project
 
 ```text
 CharacterManager/
+├── screenshots/
+│   ├── terminal-outputTP5.png
+│   └── terminal-output12.png
 ├── src/
 │   ├── Main.java
 │   └── com/
 │       └── unpri/
 │           └── charactermanager/
-│               └── model/
-│                   ├── Character.java
-│                   ├── CharacterManager.java
-│                   └── CharacterType.java
+│               ├── model/
+│               │   ├── Character.java
+│               │   ├── CharacterManager.java
+│               │   └── CharacterType.java
+│               └── view/
+│                   ├── AppTheme.java
+│                   └── MainWindow.java
 └── README.md
 ```
-
-## Identitas
-
-- **Nama:** Bona Stiven Hutagalung
-- **NIM:** 253303621216
-- **Link:** https://1drv.ms/w/c/1d78f010e614b050/IQAnfXlazQ6CS6EnSZXTuV1mAaDVG5eEce3lhblKejLtSj8?e=8JE1N0
