@@ -13,6 +13,7 @@ Aplikasi sederhana untuk mengelola karakter permainan. Project ini menggunakan c
 - [Menjalankan Program](#menjalankan-program)
 - [Struktur Project](#struktur-project)
 - [Identitas](#identitas)
+- ![Screenshot output terminal Character Manager](screenshots/terminal-outputTP5.png)
 
 ## Gambaran Umum
 
