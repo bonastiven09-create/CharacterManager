@@ -46,6 +46,10 @@ Karakter memiliki nama, tipe, level, HP, attack, dan mana. Tipe karakter didefin
 
 ## Analisis Pengujian TP5
 
+Screenshot berikut menunjukkan output pengujian TP5 di terminal:
+
+![Screenshot output terminal Character Manager TP5](screenshots/terminal-outputTP5.png)
+
 | Pengujian | Hasil yang ditunjukkan |
 | --- | --- |
 | Menambahkan nama yang sudah terdaftar | Penambahan ditolak dan total karakter tetap 3. |
