@@ -4,6 +4,8 @@ Project Java untuk menampilkan karakter dalam antarmuka grafis Swing dengan tema
 
 ## TP10 — Tema dan Kartu Karakter
 
+![Screenshot output terminal Character Manager TP10](screenshots/terminal-outputTP10.png)
+
 ### Screenshot
 
 terminal-output.png
