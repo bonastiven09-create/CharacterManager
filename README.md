@@ -6,7 +6,7 @@ Project Java untuk menampilkan karakter dalam antarmuka grafis Swing dengan tema
 
 ### Screenshot
 
-terminal-output.png
+![Screenshot output terminal Character Manager](screenshots/terminal-outputTP4.png)
 
 ### Pemisahan Tema
 
