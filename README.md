@@ -53,3 +53,9 @@ CharacterManager/
 │                   └── MainWindow.java
 └── README.md
 ```
+
+## Identitas
+
+- **Nama:** Bona Stiven Hutagalung
+- **NIM:** 253303621216
+- **Link:** https://1drv.ms/w/c/1d78f010e614b050/IQDp0EqCajPxR5xtBSTByi9XAQ8jsh1Ym_CfVPMTYoUD__Q?e=pcJWD8
