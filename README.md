@@ -31,7 +31,7 @@ TP12 menyempurnakan antarmuka Swing dengan wireframe yang terstruktur dan bar st
 
 Screenshot menunjukkan jendela Character Manager v0.5 dengan daftar karakter yang dapat digulir, legenda role, pesan status di kiri, dan versi di kanan.
 
-![Character Manager v0.5 dengan bar status](screenshots/terminal-output.png)
+![Character Manager v0.5 dengan bar status](screenshots/terminal-outputTP.png)
 
 ## Struktur Project
 
