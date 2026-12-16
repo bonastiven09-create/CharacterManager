@@ -1,42 +1,17 @@
-# Character Manager — TP12 (Java Visual SIH-6406)
+# Character Manager — TP3 (Java Visual SIH-6406)
 
-TP12 menyempurnakan antarmuka Swing dengan wireframe yang terstruktur dan bar status. Perubahan ini berfokus pada susunan komponen menggunakan layout manager agar tampilan tetap rapi saat ukuran jendela berubah.
+Project Java sederhana untuk mengelola karakter menggunakan class dan enum dalam package modular. Program mendemonstrasikan encapsulation, perhitungan statistik berdasarkan level, serta fitur mana dan status hidup karakter.
 
-## Wireframe MainWindow v0.5
+## Bukti Output Program
 
-```text
-+------------------------------------------------------------------+
-| JPanel header — BorderLayout.NORTH                               |
-|   JLabel judul                                                   |
-+-----------------------------------------------+------------------+
-| JScrollPane — BorderLayout.CENTER             | JPanel legenda   |
-|   JPanel kartu karakter                       | BorderLayout.EAST|
-|   GridLayout(0, 1)                             | BoxLayout Y_AXIS|
-|                                               |                  |
-+-----------------------------------------------+------------------+
-| JPanel status — BorderLayout.SOUTH                               |
-|   BorderLayout: status kiri, versi kanan                         |
-+------------------------------------------------------------------+
-```
+Screenshot berikut menunjukkan output program di terminal, termasuk hasil pemeriksaan `isAlive()`:
 
-## Praktik Layout dan Bar Status
-
-- Panel utama menggunakan `BorderLayout`: header ditempatkan di utara, daftar kartu yang dapat digulir di tengah, legenda role di timur, dan bar status di selatan.
-- Daftar karakter berada di dalam `JScrollPane`; kartu disusun satu kolom menggunakan `GridLayout(0, 1)`.
-- Legenda role menggunakan `BoxLayout` pada sumbu Y, sehingga chip role tersusun vertikal.
-- Bar status menggunakan `BorderLayout`: pesan status berada di kiri dan versi aplikasi di kanan. Saat jendela diperlebar, kedua label tetap di ujung masing-masing dan ruang tambahan mengisi bagian tengah.
-- Konstanta `APP_VERSION` yang sama dipakai untuk judul jendela dan label versi agar nilainya konsisten. Bar status menggunakan `FONT_MONO` dan `TEXT_MUTED` dari `AppTheme`.
-
-## Tampilan Program
-
-Screenshot menunjukkan jendela Character Manager v0.5 dengan daftar karakter yang dapat digulir, legenda role, pesan status di kiri, dan versi di kanan.
-
-![Character Manager v0.5 dengan bar status](screenshots/terminal-output.png)
+![Screenshot output terminal Character Manager](screenshots/terminal-output.png)
 
 ## Struktur Project
 
 ```text
-CharacterManager/
+CharacterrManager/
 ├── screenshots/
 │   └── terminal-output.png
 ├── src/
@@ -44,13 +19,9 @@ CharacterManager/
 │   └── com/
 │       └── unpri/
 │           └── charactermanager/
-│               ├── model/
-│               │   ├── Character.java
-│               │   ├── CharacterManager.java
-│               │   └── CharacterType.java
-│               └── view/
-│                   ├── AppTheme.java
-│                   └── MainWindow.java
+│               └── model/
+│                   ├── Character.java
+│                   └── CharacterType.java
 └── README.md
 ```
 
@@ -58,4 +29,4 @@ CharacterManager/
 
 - **Nama:** Bona Stiven Hutagalung
 - **NIM:** 253303621216
-- **Link:** https://1drv.ms/w/c/1d78f010e614b050/IQDp0EqCajPxR5xtBSTByi9XAQ8jsh1Ym_CfVPMTYoUD__Q?e=pcJWD8
+- **Google Docs Bagian D:** [JavaVisual_TP03](253303621216)
